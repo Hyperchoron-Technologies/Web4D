@@ -2,10 +2,6 @@
 
 *A web-based viewer for exploring real 4-D geometry and textures.*
 
-🌐 **[Launch Web4D](index.html)** | 📖 **[Quick Start Guide](QUICKSTART.md)**
-
----
-
 ## What is Web4D?
 
 **Web4D** is a **browser-based viewer** for **polychora**—true 4-D shapes. It loads:
