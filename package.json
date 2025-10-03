@@ -1,0 +1,20 @@
+{
+  "name": "web4d",
+  "version": "1.0.0",
+  "description": "A 4D Polychora Renderer - Static Website",
+  "type": "module",
+  "scripts": {
+    "dev": "npx serve -l 3000 .",
+    "start": "npx serve -l 3000 ."
+  },
+  "keywords": [
+    "4d",
+    "geometry",
+    "polychora",
+    "tesseract",
+    "visualization"
+  ],
+  "author": "",
+  "license": "MIT"
+}
+
